@@ -73,7 +73,7 @@ Similar to `-s` this option can accept multiple files in various forms.
 
 `-i DIR_OR_FILE [DIR_OR_FILE ...], --image DIR_OR_FILE [DIR_OR_FILE ...], --images DIR_OR_FILE [DIR_OR_FILE ...]`
 
-Optional. Image files in supported formats. Image files can be created with [wapp_image](wapp_image.md).
+Optional. Image files in supported formats. Image files can be created with [wapp_image](wapp_image).
 
 Similar to `-s` this option can accept multiple files in various forms.
 
