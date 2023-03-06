@@ -22,7 +22,7 @@ wapp info [-h] input_file
 # Commands
 ## `create`
 
-Pack resources and creates application file. The command can be abbreviated as `c`.
+Pack resources and creates application file. This command can be abbreviated as `c`.
 
 ```
 wapp create [-h] [-v] -m APPMETA_JSON -s DIR_OR_FILE [DIR_OR_FILE ...] [-l DIR_OR_FILE [DIR_OR_FILE ...]]
@@ -73,7 +73,7 @@ Similar to `-s` this option can accept multiple files in various forms.
 
 `-i DIR_OR_FILE [DIR_OR_FILE ...], --image DIR_OR_FILE [DIR_OR_FILE ...], --images DIR_OR_FILE [DIR_OR_FILE ...]`
 
-Optional. Image files in supported formats. Image files can be created with [wapp-image](wapp-image.md).
+Optional. Image files in supported formats. Image files can be created with [wapp_image](wapp_image.md).
 
 Similar to `-s` this option can accept multiple files in various forms.
 
@@ -95,7 +95,7 @@ This option can also be `-` for STDOUT
 
 ## `extract`
 
-Extracts resources from `.wapp` file. The command can be abbreviated as `x`.
+Extracts resources from `.wapp` file. This command can be abbreviated as `x`.
 
 ```
 wapp extract [-h] [-v] -o OUTPUT_DIR input_file
@@ -115,7 +115,7 @@ Input `.wapp` file
 
 ## `info`
 
-Prints information about `.wapp` file, including version, type, display_name and all contents.
+Prints information about `.wapp` file, including version, type, display_name, and all contents. This command can be abbreviated as `i`.
 
 ```
 wapp info [-h] input_file
