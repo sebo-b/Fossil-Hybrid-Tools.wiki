@@ -19,7 +19,7 @@ wapp info [-h] input_file
 
 `-v, --verbose` verbose output
 
-# Commands
+# COMMANDS
 ## `create`
 
 Pack resources and creates application file. This command can be abbreviated as `c`.
@@ -107,7 +107,7 @@ wapp extract [-h] [-v] -o OUTPUT_DIR input_file
 
 Output directory. If the directory exists, the tool will warn and extract resources into it; existing files won't be deleted but can be overwritten (if name matches) without a further warning.
 
-## Input file
+### Input file
 
 `input_file`
 
