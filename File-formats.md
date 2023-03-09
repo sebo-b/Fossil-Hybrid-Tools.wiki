@@ -26,7 +26,7 @@ The origin of pixels in the file is upper-left corner (pixels fill from left-to-
 
 The last two bytes have to be `0xFFFF`
 
-## RAW
+## RAW image
 
 Raw images are much simpler than RLE. It is a format only for square images (TODO: check if 240x240 or any square size) consisting of 2-bit greyscale pixels without an alpha channel. All 2-bits are packed into bytes starting from the highest bits in a byte. The origin of pixels is lower-right corner (pixels fill from right-to-left, then bottom-to-top).
 
@@ -53,3 +53,7 @@ so the image will look like this:
 01 11 10 10
 10 11 01 11
 ```
+
+# WAPP file
+
+TODO
